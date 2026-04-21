@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Cato's Gallery</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <div class="main-wrapper">
+        <header class="banner">
+            <img src="../assets/images/rei.gif" alt="Banner" class="banner-img">
+            <div class="top-bar">
+                <h1 class="pixel-title">Cato</h1>
+                <nav>
+                    <a href="../index.html">HOME</a>
+                    <a href="#">GALLERY</a>
+                </nav>
+            </div>
+        </header>
+
+        <main class="gallery-container">
+            <div class="grid-imagenes"></div>
+        </main>
+    </div>
+
+    <div id="imageModal" class="cyber-modal">
+        <div class="modal-content-wrapper">
+            <span class="close-modal">&times; [cerrar]</span>
+            <img id="img01" class="modal-main-img" src="" alt="Modal Image">
+            <p id="caption" class="modal-caption"></p>
+        </div>
+    </div>
+
+    <script type="module">
+        import { images } from '../JS/GalleryData.js';
+        import { renderGallery } from '../JS/GalleryUI.js';
+
+        // Iniciamos la galería inyectando los datos
+        renderGallery(images);
+    </script>
+</body>
+</html>

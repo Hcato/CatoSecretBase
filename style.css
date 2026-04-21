@@ -1,0 +1,332 @@
+:root {
+
+    --bg-color: #e0d1ff; /* Fondo lavanda claro */
+
+    --container-bg: #f5f0ff;
+
+    --border-color: #b392ff;
+
+    --text-color: #4a3b6d;
+
+    --accent-color: #8a2be2;
+
+    --font-mono: 'Courier New', monospace;
+
+}
+@font-face {
+    font-family: 'PixelFont'; 
+    src: url('assets/fonts/A\ Goblin\ Appears!.otf') format('truetype'); 
+    font-weight: normal;
+    font-style: normal;
+}
+body {
+    background-image: url('assets/images/amusement_park_new.webp');
+    background-size: 120% 120%;
+    background-attachment: fixed;
+    background-position: center;
+    font-family: var(--font-mono);
+    color: var(--text-color);
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+}
+
+.main-wrapper {
+    max-width: 1000px;
+    width: 100%;
+    background: var(--container-bg);
+    border: 3px solid var(--border-color);
+    padding: 10px;
+    min-height: 800px;
+}
+
+/* Header & Nav */
+.banner-img {
+    position: relative;
+    z-index: 3;
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    border: 1px solid var(--border-color);
+}
+
+.top-bar {
+    top: 289px;
+    position: absolute;
+    z-index: 4;
+    display: flex;
+    justify-items: flex-start;
+    align-items: center;
+    padding: 0;
+}
+.top-bar h1 {
+    font-family: PixelFont, var(--font-mono);
+    padding: 20px;
+    padding-top: 4px;
+    border-radius: 5px;
+}
+.top-bar nav{
+    display: flex;
+    padding-left: 60px;
+}
+.top-bar nav a {
+    margin-left: -11px;
+    border-top-left-radius: 8px;
+    border-top-right-radius: 8px;
+    background-color: var(--container-bg);
+    padding: 12px;
+    background-origin: padding-box;
+    color: var(--accent-color);
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 0.9rem;
+}
+
+.pixel-title {
+    font-size: 1.5rem;
+    background: var(--border-color);
+    color: white;
+    padding: 5px 15px;
+}
+
+.three-column-layout {
+    display: grid;
+    grid-template-columns: 220px 1fr 220px; 
+    gap: 15px;
+    margin-top: 15px;
+}
+
+.box {
+    border: 1px solid var(--border-color);
+    margin-bottom: 15px;
+    background: white;
+}
+
+.box-title {
+    font-family: PixelFont, var(--font-mono);
+    background: #f0eaff;
+    font-size: 0.4rem;
+    padding: 3px 8px;
+    margin: 0;
+    border-bottom: 1px solid var(--border-color);
+    color: var(--accent-color);
+    text-transform: lowercase;
+}
+
+.box p, .box div, .box ul {
+    padding: 10px;
+    font-size: 0.85rem;
+    margin: 0;
+}
+
+/* Detalles específicos */
+.avatar {
+    width: calc(100% - 20px);
+    margin: 10px;
+    border: 1px solid #ddd;
+}
+
+.highlight {
+    color: var(--accent-color);
+    text-decoration: underline;
+}
+
+.info-list p span, .social-links p span {
+    float: right;
+    color: var(--accent-color);
+    font-weight: bold;
+}
+
+.counter-box {
+    text-align: center;
+    font-weight: bold;
+    background: #000;
+    color: #0f0; /* Estilo retro digital */
+}
+
+/* Responsivo para móviles */
+@media (max-width: 850px) {
+    .three-column-layout {
+        grid-template-columns: 1fr;
+    }
+}
+.pixel-list{
+    list-style-type: none;
+    padding-left: 20px;
+}
+.terminal-footer {
+    background-color: rgba(26, 11, 46, 0.8); /* Fondo oscuro semi-transparente */
+    border: 1px solid var(--border-color);
+    padding: 15px;
+    margin-top: 20px;
+    font-family: var(--font-mono);
+    box-shadow: inset 0 0 10px rgba(138, 43, 226, 0.2);
+    position: relative;
+    overflow: hidden;
+}
+
+/* Efecto de línea de escaneo tipo terminal antigua */
+.terminal-footer::before {
+    content: " ";
+    display: block;
+    position: absolute;
+    top: 0; left: 0; bottom: 0; right: 0;
+    background: linear-gradient(
+        rgba(18, 16, 16, 0) 50%, 
+        rgba(0, 0, 0, 0.1) 50%
+    ), linear-gradient(
+        90deg, 
+        rgba(255, 0, 0, 0.03), 
+        rgba(0, 255, 0, 0.01), 
+        rgba(0, 0, 255, 0.03)
+    );
+    z-index: 2;
+    background-size: 100% 2px, 3px 100%;
+    pointer-events: none;
+}
+
+.terminal-footer p {
+margin: 5px 0;
+    font-size: 0.9rem;
+    /* Cambia esto por un color claro */
+    color: #e0e0e0; 
+    /* El text-shadow ayuda a que resalte sobre fondos oscuros */
+    text-shadow: 0 0 5px rgba(224, 224, 224, 0.5);
+}
+
+/* Estilo específico para el número del contador */
+#visit-count {
+    color: #00ff41; /* Verde terminal clásico o puedes usar var(--accent-color) */
+    font-weight: bold;
+    letter-spacing: 2px;
+    text-shadow: 0 0 8px rgba(0, 255, 65, 0.6);
+}
+.terminal-prompt {
+    color: #8a2be2; /* Púrpura tipo Evangelion */
+    font-weight: bold;
+}
+/* Contenedor principal en malla */
+.grid-imagenes {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 20px;
+    padding: 20px;
+}
+
+/* La tarjeta de cada imagen */
+.gallery-item {
+    background: #ffffff;
+    border: 2px solid var(--accent-color);
+    padding: 10px;
+    box-shadow: 5px 5px 0px var(--accent-color); /* Sombra sólida retro */
+    transition: transform 0.2s ease;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.gallery-item:hover {
+    transform: translate(-2px, -2px);
+    box-shadow: 7px 7px 0px #00ff41; /* Cambio a verde neón al pasar el mouse */
+}
+
+/* La imagen dentro de la galería */
+.gallery-img {
+    width: 100%;
+    height: auto;
+    border: 1px solid #ddd;
+    image-rendering: pixelated; /* Mantiene el look retro si son gifs pequeños */
+}
+
+/* Tu título ajustado */
+.gallery-title {
+    margin-top: 8px;
+    font-family: PixelFont, var(--font-mono);
+    background: #f0eaff;
+    width: 100%;
+    text-align: center;
+    font-size: 0.6rem; /* Un poco más grande para legibilidad */
+    color: var(--accent-color);
+    text-transform: lowercase;
+    border-top: 1px dashed var(--accent-color);
+    padding: 4px 0;
+}
+/* --- ESTILOS DEL MODAL (CYBER-MODAL) --- */
+
+/* Contenedor de fondo (oscurecido) */
+.cyber-modal {
+    display: none; /* Oculto por defecto */
+    position: fixed; /* Fijo en la pantalla */
+    z-index: 1000; /* Por encima de todo */
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    overflow: auto; /* Scroll si la imagen es gigante */
+    background-color: rgba(26, 11, 46, 0.9); /* Púrpura oscuro profundo */
+    backdrop-filter: blur(8px); /* Desenfoque de fondo retro */
+}
+
+/* Envoltorio del contenido (la tarjeta) */
+.modal-content-wrapper {
+    position: relative;
+    background-color: #ffffff;
+    margin: 5% auto; /* Centrado con margen arriba */
+    padding: 15px;
+    border: 3px solid var(--accent-color); /* Borde neón */
+    width: 80%;
+    max-width: 800px; /* Ancho máximo */
+    box-shadow: 0 0 20px var(--accent-color), /* Glow neón */
+                inset 0 0 10px rgba(138, 43, 226, 0.2);
+    animation: zoomIn 0.3s ease; /* Animación de apertura */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* La imagen principal dentro del modal */
+.modal-main-img {
+    width: 100%;
+    height: auto;
+    border: 1px solid #ddd;
+    margin-top: 10px;
+    image-rendering: pixelated; /* Look retro para GIFs */
+}
+
+/* El título/caption dentro del modal */
+.modal-caption {
+    margin-top: 10px;
+    font-family: PixelFont, var(--font-mono);
+    font-size: 0.8rem;
+    color: var(--accent-color);
+    text-align: center;
+    width: 100%;
+    border-top: 1px dashed var(--accent-color);
+    padding: 5px 0;
+}
+
+/* El botón de cerrar (la X) */
+.close-modal {
+    position: absolute;
+    top: -15px;
+    right: 15px;
+    color: var(--accent-color);
+    font-size: 1.2rem;
+    font-family: var(--font-mono);
+    cursor: pointer;
+    background-color: #ffffff;
+    padding: 2px 10px;
+    border: 2px solid var(--accent-color);
+    text-transform: lowercase;
+}
+
+.close-modal:hover {
+    color: #00ff41; /* Cambio a verde neón al hover */
+    border-color: #00ff41;
+}
+
+/* Animación de apertura */
+@keyframes zoomIn {
+    from {transform: scale(0); opacity: 0;}
+    to {transform: scale(1); opacity: 1;}
+}

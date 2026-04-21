@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Cato's Secret Base</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="main-wrapper">
+        <header class="banner">
+            <img src="assets/images/rei.gif" alt="Banner" class="banner-img">
+            <div class="top-bar">
+            <h1 class="pixel-title">Cato</h1>
+            <nav>
+                <a href="#">HOME</a>
+                <a href="./gallery/index.html">GALLERY</a>
+            </nav>
+        </div>
+        </header>
+
+        <div class="three-column-layout">
+            
+            <aside class="col-left">
+                <section class="box">
+                    <h2 class="box-title">~ ABOUT ME ~</h2>
+                    <img src="assets/images/akane20261.2.webp" alt="Avatar" class="avatar">
+                    <div class="info-list">
+                        <p><span>Age</span> 20</p>
+                        <p><span>Country</span> México</p>
+                        <p><span>Pronouns</span> He/Him</p>
+                        <p><span>Personality</span> INTJ</p>
+                    </div>
+                </section>
+
+                <section class="box">
+                    <h2 class="box-title">~ L/F ANIME ~</h2>
+                    <ul class="pixel-list">
+                        <li>✦ Evangelion</li>
+                        <li>✦ Ranma 1/2</li>
+                        <li>✦ Fate Stay Night</li>
+                    </ul>
+                </section>
+            </aside>
+
+            <main class="col-center">
+                <section class="box">
+                    <p class="last-update">Last update: 08.04.2026</p>
+                    <h2 class="box-title">~ introduction / about me ~</h2>
+                    <div class="content">
+                        <p>Hi my name is Hector and I work in <span class="highlight">Web Development</span> and develop full-stack systems.</p>
+                        <p>I'm a passionate developer who loves creating innovative web solutions while maintaining a focus on user experience and performance.</p>
+                        <p><strong>About Me:</strong> I'm love retro aesthetics, the breakcore genre, and minimalism.</p>
+                    </div>
+                </section>
+
+                <section class="box">
+                    <h2 class="box-title">~ tech stack ~</h2>
+                    <p>JavaScript, Python, Angular, HTML, CSS, React, Node.js, Java, C++, SQL Language, MongoDB, Kotlin, Blender and TypeScript.</p>
+                </section>
+
+                <section class="box">
+                    <h2 class="box-title">~ projects ~</h2>
+                    <ul class="pixel-list">
+                        <li><a href="https://github.com/Hcato/AOS.git"><strong>AOS</strong></a> - App movil of streaming with massive experience functionality.</li>
+                        <li><a href="https://github.com/Hcato/AssistentV2.git"><strong>AssistentV2</strong></a> - App movil with 3D model assistance.</li>
+                    </ul>
+                </section>
+            </main>
+
+            <aside class="col-right">
+                <section class="box">
+                    <h2 class="box-title">~ SOCIALS ~</h2>
+                    <div class="social-links">
+                        <p>GitHub <a href="https://github.com/Hcato" target="_blank" rel="noopener noreferrer"><span>@Hcato</span></a></p>
+                        <p>Twitter <a href="https://twitter.com/Catoh08" target="_blank" rel="noopener noreferrer"><span>@Catoh08</span></a></p>
+                        <p>Discord <span>cato0880</span></p>
+                    </div>
+                </section>
+
+                <section class="box">
+                    <h2 class="box-title">~ STATUS ~</h2>
+                    <p><strong>Last Game:</strong> Elden Ring</p>
+                    <p><strong>Last Anime:</strong> Chainsaw Man</p>
+                </section>
+
+                <div class="terminal-footer">
+                    <p><span style="color: var(--accent-color);">guest@cato-base</span>:~$ visits --list</p>
+                    <p>TOTAL_VIEWS: <code id="visit-count">000000</code></p>
+                </div>
+
+                <script type="module">
+                  import { setupCounter } from './JS/Firebase.js';
+                  setupCounter();
+                </script>
+            </aside>
+
+        </div>
+    </div>
+</body>
+</html>
